@@ -13,3 +13,9 @@ node main.ts
 ```
 
 This clears the contents of `/output` and writes `entry.png` (1024×1024 PNG) there. Deterministic: every run produces the same file.
+
+Verify the written file (PNG signature, 1024×1024 IHDR dimensions, size ≤ 1 MiB, sha256):
+
+```sh
+node main.ts --verify
+```
